@@ -1,0 +1,9 @@
+{
+  "name": "Biblioteca de Exercícios",
+  "short_name": "Biblioteca",
+  "description": "Biblioteca de exercícios por grupos musculares.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#e50914"
+}
